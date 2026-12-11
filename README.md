@@ -1,6 +1,6 @@
-# Rovix AI
+# Kovivo AI
 
-A simple GitHub Pages download website for **Rovix AI**, an Android media-editing and processing app.
+A simple GitHub Pages download website for **Kovivo AI**, an Android media-editing and processing app.
 
 The website has one main purpose: explain the app and let visitors download the APK stored at the root of this repository.
 
@@ -9,25 +9,25 @@ The website has one main purpose: explain the app and let visitors download the 
 Keep these files in the repository root:
 
 ```text
-RovixAI/
+KovivoAI/
 ├── index.html
 ├── README.md
 ├── LICENSE
-├── Volume-Guard-icon.png
-└── RovixAI.apk
+├── KovivoAI-icon.png
+└── KovivoAI.apk
 ```
 
 - `index.html` — the complete responsive website. CSS is included in the file; no build tools or external libraries are required.
 - `README.md` — project information and publishing instructions.
 - `LICENSE` — MIT License for the website implementation and website documentation only.
-- `Volume-Guard-icon.png` — the favicon and touch icon referenced by `index.html`.
-- `RovixAI.apk` — the Android package downloaded by the website's main button.
+- `KovivoAI-icon.png` — the favicon and touch icon referenced by `index.html`.
+- `KovivoAI.apk` — the Android package downloaded by the website's main button.
 
-The icon filename is intentionally `Volume-Guard-icon.png`, as requested. Do not rename it unless you also update the icon paths in `index.html`.
+The icon filename is intentionally `KovivoAI-icon.png`, as requested. Do not rename it unless you also update the icon paths in `index.html`.
 
 ## About the Android app
 
-Rovix AI is a native Android media editor built around a local media-processing engine. It combines standalone editing tools with larger creative workflows. Local editing does not require an account; optional online libraries and network tools need an internet connection.
+Kovivo AI is a native Android media editor built around a local media-processing engine. It combines standalone editing tools with larger creative workflows. Local editing does not require an account; optional online libraries and network tools need an internet connection.
 
 ### Main capabilities
 
@@ -43,7 +43,7 @@ Feature availability depends on the exact APK build, input format and device. Do
 
 ## Offline and online behaviour
 
-Rovix AI is **offline-first**, not an entirely network-free application:
+Kovivo AI is **offline-first**, not an entirely network-free application:
 
 - The core editing engine processes local media on the device.
 - Local editing and export workflows are designed to work without an account or an internet connection.
@@ -60,12 +60,12 @@ The v1.4.2 project documentation lists these requirements for the documented bui
 - A 64-bit ARM Android device (`arm64-v8a`). A 32-bit-only device is not supported by the documented native build.
 - Some media exports use software encoding rather than Android hardware video encoders. Long or high-resolution exports may therefore take longer and use more battery or generate additional heat.
 
-These details describe the documented source build. Before publishing an APK, confirm that the actual `RovixAI.apk` matches the source version and architecture you intend to distribute.
+These details describe the documented source build. Before publishing an APK, confirm that the actual `KovivoAI.apk` matches the source version and architecture you intend to distribute.
 
 ## Download and install
 
 1. Open the GitHub Pages website and tap **Download APK**.
-2. Open `RovixAI.apk` from the device's Downloads folder or file manager.
+2. Open `KovivoAI.apk` from the device's Downloads folder or file manager.
 3. If Android asks for permission to install apps from that source, allow the browser or file manager you used to open the APK. This is the Android unknown-source installation permission; it is not a request to disable Play Protect.
 4. Complete the installation. You can turn the per-source installation permission off again afterwards.
 5. Keep Google Play Protect enabled and allow it to scan the APK. If Play Protect reports the file as harmful or blocks the installation, do not bypass the warning. Stop and verify the APK with the publisher before distributing or installing it.
@@ -74,15 +74,15 @@ These details describe the documented source build. Before publishing an APK, co
 
 ## GitHub Pages setup
 
-1. Upload `index.html`, `README.md`, `LICENSE`, `Volume-Guard-icon.png` and `RovixAI.apk` to the root of the `main` branch (or the branch you plan to publish).
+1. Upload `index.html`, `README.md`, `LICENSE`, `KovivoAI-icon.png` and `KovivoAI.apk` to the root of the `main` branch (or the branch you plan to publish).
 2. Open the repository's **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select the publishing branch and the `/ (root)` folder, then save.
 5. After GitHub Pages finishes deploying, open:
 
-   `https://alian69.github.io/RovixAI/`
+   `https://alian69.github.io/KovivoAI/`
 
-The download button uses a relative link to `RovixAI.apk`. Keep that exact filename in the same root directory as `index.html`.
+The download button uses a relative link to `KovivoAI.apk`. Keep that exact filename in the same root directory as `index.html`.
 
 ## Before publishing a new APK
 
@@ -95,13 +95,13 @@ The download button uses a relative link to `RovixAI.apk`. Keep that exact filen
 
 ## Important licensing scope
 
-The `LICENSE` file applies to the website implementation and website documentation only. It does **not** place `RovixAI.apk`, the Android application source, FFmpeg, native libraries, or third-party assets under the MIT License. Those components retain their own licences and distribution requirements. In particular, comply with the licences and corresponding-source obligations applicable to the exact FFmpeg build and every bundled dependency.
+The `LICENSE` file applies to the website implementation and website documentation only. It does **not** place `KovivoAI.apk`, the Android application source, FFmpeg, native libraries, or third-party assets under the MIT License. Those components retain their own licences and distribution requirements. In particular, comply with the licences and corresponding-source obligations applicable to the exact FFmpeg build and every bundled dependency.
 
 ## Website implementation
 
 - Plain HTML and CSS in one file.
 - Responsive layout for mobile and desktop.
 - No JavaScript framework, backend, analytics or build step.
-- Favicon path: `Volume-Guard-icon.png`.
-- APK path: `RovixAI.apk`.
+- Favicon path: `KovivoAI-icon.png`.
+- APK path: `KovivoAI.apk`.
 - Browser tap-highlight is disabled; buttons use a small custom press animation instead.
